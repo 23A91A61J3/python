@@ -1,0 +1,9 @@
+X, P, M = map(int, input().split())
+if X >= 5:
+    cost = (X - 1) * P
+else:
+    cost = X * P
+if M >= cost:
+    print("YES")
+else:
+    print("NO")
