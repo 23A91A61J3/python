@@ -1,0 +1,5 @@
+import math
+s = input().strip()
+vowels = {'A', 'E', 'I', 'O', 'U'}
+consonant_count = sum(1 for char in s if char not in vowels)
+print(math.factorial(consonant_count))
