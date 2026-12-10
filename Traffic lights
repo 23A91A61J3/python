@@ -1,0 +1,5 @@
+G, R, T = map(int, input().split())
+if T % (G + R) < G:
+    print("GREEN")
+else:
+    print("RED")
