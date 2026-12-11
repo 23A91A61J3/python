@@ -1,0 +1,5 @@
+S = input().strip()
+if "".join(sorted(S)) == "act":
+    print("YES")
+else:
+    print("NO")
