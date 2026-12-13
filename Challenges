@@ -1,0 +1,10 @@
+F, C, G = map(int, input().split())
+
+cost_b = C * G
+
+if F < cost_b:
+    print("A")
+elif cost_b < F:
+    print("B")
+else:
+    print("EQUAL")
