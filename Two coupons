@@ -1,0 +1,9 @@
+X, Y = map(int, input().split())
+
+options = [
+    X,                     
+    X - Y,               
+    (9 * X) // 10,         
+    (9 * (X - Y)) // 10,   
+]
+print(min(options))
